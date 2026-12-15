@@ -30,16 +30,32 @@
 
 **所有方案都必须先完成这一步！** 很多同学停留在“课程列表外层”就执行脚本，会提示找不到课程：
 
-1. 用电脑浏览器（推荐 **Chrome / Edge**）登录云大学堂：`https://course.ynu.edu.cn`
-2. 进入 **「课程直录播」**（在线课堂 / 录播回看入口）；
+1. 用电脑浏览器（推荐 **Chrome / Edge**）登录云大学堂：[https://course.ynu.edu.cn](https://course.ynu.edu.cn)
+2. 点击顶部导航栏的 **「课堂直录播」**（在线课堂 / 录播回看入口）：
+
+   ![云大学堂首页点击顶部课堂直录播](./docs/images/01-ynu-home.jpg)
+
 3. **关键一步**：点击进入你要复习的**某一门具体课程的视频播放页**（点任意一节课进去即可，脚本会自动拉取整门课第 1 周到最新一周的全部录播，无需逐节点击！）。
 
 ### ✅ 核对浏览器地址栏（非常重要！）
 
 | 检查项 | ❌ 错误页面（列表外层，不能运行） | ✅ 正确页面（具体课程播放页，可以运行） |
 | :--- | :--- | :--- |
-| **地址栏网址** | `https://course.ynu.edu.cn/learn/videoreview` | `https://course.ynu.edu.cn/learn/videoreview/一串ID?id=数字&schoolYear=...&semester=...` |
-| **页面画面** | 展示很多门课的卡片列表 | 上方是**课程视频播放器**，下方有「本节概要 / 笔记 / 智能问答 / **语音文本**」标签 |
+| **地址栏网址** | `https://course.ynu.edu.cn/learn/videoreview?...`（无具体课程 ID） | `https://course.ynu.edu.cn/learn/videoreview/一串ID?id=数字&schoolYear=...&semester=...` |
+| **页面画面** | 展示很多门课的卡片列表 | 上方/中间是**课程视频播放器**，左侧有「目录」，右侧有「本节概要 / 笔记 / 智能问答 / **语音文本**」标签 |
+
+<details>
+<summary>📸 点击展开：❌ 错误页面 vs ✅ 正确页面 画面对照</summary>
+
+**❌ 错误页面（停留在「课堂直录播」课程列表外层，此时不要运行脚本）：**
+
+![错误页面：课堂直录播课程列表外层](./docs/images/02-videoreview-list.jpg)
+
+**✅ 正确页面（点进具体课程播放页，地址栏含 `/videoreview/<课程ID>?id=...`，此时可以运行脚本）：**
+
+![正确页面：具体课程直录播播放页](./docs/images/03-course-player.jpg)
+
+</details>
 
 ---
 
