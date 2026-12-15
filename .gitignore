@@ -1,0 +1,29 @@
+# 绝对禁止提交的登录凭证与隐私文件
+.ynu_cookie.txt
+.ynu_cookie.txt.txt
+*.cookie
+*cookie*.txt
+.env
+.env.*
+
+# 禁止提交个人课程原始导出数据与逐字稿（尊重教师知识产权与隐私）
+*_raw_export.json
+*_全课逐字稿.md
+00_raw_data/
+01_原始逐字稿/
+02_每节课笔记/
+00_课程信息与提取核查报告.md
+03_期末总复习手册.md
+04_老师划重点原话摘录.md
+05_高频考点自测题与背诵卡片.md
+*.vtt
+
+# Python / 系统临时文件
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+desktop.ini
